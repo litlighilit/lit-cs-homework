@@ -1,0 +1,3 @@
+[submodule "pandoc_word_template"]
+	path = pandoc_word_template
+	url = https://github.com/Achuan-2/pandoc_word_template
